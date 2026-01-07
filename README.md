@@ -33,6 +33,13 @@ Python · SQL · Power BI · Excel · Git · Jupyter Notebook
 **Libraries:**  
 Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn  
 
+### Certifications
+- Professional Certificate Program in AI and Data Science – UpGrad  
+- Generative AI for Data science and AI Practitioners - Microsoft + UpGrad
+- Certificate of recognition: Data Science Internship - Uber
+- AI White belt - Tech Mahindra
+- Python for Data Science - Udemy
+
 ### Currently Learning
 - Advanced Machine Learning techniques  
 - Model deployment & business-focused analytics  
