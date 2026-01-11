@@ -30,6 +30,9 @@ I enjoy turning raw data into meaningful insights and building data-driven solut
 **Languages & Tools:**  
 Python · SQL · Power BI · Excel · Git · Jupyter Notebook  
 
+**Machine Learning:**
+Classification Models, Model Evaluation
+
 **Libraries:**  
 Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn  
 
